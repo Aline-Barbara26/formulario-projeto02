@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto 02 - Construindo formulários</title>
+</head>
+<body>
+    <h1>Construindo formulários</h1>
+    <br>
+    <form action="/" method="POST">
+        <fieldset>
+            <legend>1.Dados Pessoais</legend>
+            <div>
+                <label for="nome-completo">Nome completo:</label>
+                <input type="text" name="nome" id="nome-completo"  required autocomplete="on"/>
+            </div>
+            <div>
+                <label for="user-date">Data de nascimento:</label>
+                <input type="date" name="data de nascimento" id="user-date"  required autocomplete="on">
+            </div>
+            <div>
+                <label for="cpf">CPF:</label>
+                <input type="text" name="cpf" id="cpf" required autocomplete="on">
+            </div>
+            <legend>Informe seu sexo:</legend>
+            <div>
+                <label for="sexo">Feminino</label>
+                <input type="radio" name="sexo" id="sexo">
+            </div>
+            <div>
+                <label for="sexo">Masculino</label>
+                <input type="radio" name="sexo" id="sexo">
+            </div>
+            <div>
+                <label for="sexo">Outro</label>
+                <input type="radio" name="sexo" id="sexo">
+            </div>
+            <div>
+                <label for="sexo">Prefiro não informar</label>
+                <input type="radio" name="sexo" id="sexo">
+            </div>
+            <div>
+                <label for="email">E-mail:</label>
+                <input type="text" name="email" id="email">
+            </div>
+            <div>
+                <label for="tel">Telefone:</label>
+                <input type="tel" name="celular" id="tel">
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+           <legend>2. Endereço</legend> 
+            <div>
+                <label for="estado">Estado:</label>
+                <select name="estado">
+                    <option value=""></option>
+                    <option value="ac">Acre</option>
+                    <option value="al">Alagoas</option>
+                    <option value="ap">Amapá</option>
+                    <option value="am">Amazonas</option>
+                    <option value="ba">Bahia</option>
+                    <option value="ce">Ceará</option>
+                    <option value="df">Distrito Federal</option>
+                    <option value="es">Espírito Santo</option>
+                    <option value="go">Goiás</option>
+                    <option value="ma">Maranhão</option>
+                    <option value="mt">Mato Grosso</option>
+                    <option value="ms">Mato Grosso do Sul</option>
+                    <option value="mg">Minas Gerais</option>
+                    <option value="pa">Pará</option>
+                    <option value="pb">Paraíba</option>
+                    <option value="pr">Paraná</option>
+                    <option value="pe">Pernambuco</option>
+                    <option value="pi">Piauí</option>
+                    <option value="rj">Rio de Janeiro</option>
+                    <option value="rn">Rio Grande do Norte</option>
+                    <option value="rs">Rio Grande do Sul</option>
+                    <option value="ro">Rondônia</option>
+                    <option value="rr">Roraima</option>
+                    <option value="sc">Santa Catarina</option>
+                    <option value="sp">São Paulo</option>
+                    <option value="se">Sergipe</option>
+                    <option value="to">Tocantins</option>
+
+                </select>
+                 
+            </div>
+            <div>
+                <label for="cidade">Cidade:</label>
+                <input type="text" name="cidade" id="cidade">
+            </div>
+            <div>
+                <label for="cep">CEP:</label>
+                <input type="text" name="cep da rua" id="cep">
+            </div>
+            <div>
+                <label for="bairro">Bairro:</label>
+                <input type="text" name="bairro" id="bairro">
+            </div>
+            <div>
+                <label for="rua">Rua:</label>
+                <input type="text" name="rua" id="rua">
+            </div>
+            <div>
+                <label for="numero">Número:</label>
+                <input type="number" name="numero da casa" id="numero">
+            </div>
+            <div>
+                <label for="complemento">Complemento:</label>
+                <input type="text" name="complemento da localizacao" id="complemento">
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>3.Informações sobre o plano</legend>
+            <div>
+            <label for="plano">Escolha seu plano</label>
+                <select name="plano">
+                    <option value=""></option>
+                    <option value="pm">Plano mensal</option>
+                    <option value="pt">Plano trimestral</option>
+                    <option value="ps">Plano semestral</option>
+                </select>
+            </div>
+            <div>
+            <label for="turno">Turno de preferência</label>
+                <select name="turno">
+                    <option value=""></option>
+                    <option value="m">Manhã</option>
+                    <option value="t">Tarde</option>
+                    <option value="n">Noite</option>
+                </select>
+            </div>
+            <div>
+            <label for="objetivo">Qual é o seu principal objetivo</label>
+                <select name="objetivo">
+                    <option value=""></option>
+                    <option value="gm">Ganho de massa muscular</option>
+                    <option value="e">Emagrecimento</option>
+                    <option value="cf">Condicionamento físico</option>
+                    <option value="sqv">Saúde e qualidade de vida</option>
+                    <option value="o">Outro</option>
+                </select>
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>4. Modalidades de interesse</legend>
+            <div>
+              <label for="escolheu-musculacao">Musculação</label>  
+              <input type="checkbox" name="musculacao" id="escolheu-musculacao">
+            </div>
+            <div>
+                <label for="escolheu-funcional">Treinamento funcional</label>
+                <input type="checkbox" name="funcional" id="escolheu-funcional">
+            </div>
+            <div>
+                <label for="escolheu-natacao">Natação</label>
+                <input type="checkbox" name="natacao" id="escolheu-natacao">
+            </div>
+            <div>   
+                <label for="escolheu-pilates">Pilates</label>
+                <input type="checkbox" name="pilates" id="escolheu-pilates">
+            </div>
+            <div>
+                <label for="escolheu-danca">Dança</label>
+                <input type="checkbox" name="danca" id="escolheu-danca">
+            </div>
+            <div>
+                <label for="escolheu-artesmaciais">Artes marciais</label>
+                <input type="checkbox" name="artesmaciais" id="escolheu-artesmaciais">
+            </div>
+            <div>
+                <label for="escolheu-spinning">Spinning</label>
+                <input type="checkbox" name="Spinning" id="escolheu-spinning">
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>5. Informações complementares</legend>
+            <div>
+                <label for="inf-adicionais">Informações adicionais: </label>
+                <input type="text" name="informacoes-adicionais" id="inf-adicionais">
+            </div>
+            <legend>Já praticou atividades físicas: </legend>
+            <div>   
+                <label for="ja-praticou-atividades">Sim </label>
+                <input type="radio" name="historico-atividades" id="ja-praticou-atividades">
+                <label for="qual-atividade"> Qual atividade praticou:</label>
+                <input type="text" name="historico" id="qual-atividade">
+            </div>
+            <div>
+                <label for="ja-praticou-atividades">Não</label>
+                <input type="radio" name="historico-atividades" id="ja-praticou-atividades">
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>6. Documentação</legend>
+            <div>
+                <label for="arquivo do usuario">Carregue seu arquivo</label>
+                <input type="file" name="documentos" id="arquivo do usuario" required autocomplete="on">
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>7. Termos e autorização</legend>
+            <div>
+               <p>
+               Os dados fornecidos serão utilizados pela academia para fins de cadastro e contato.
+               </p>
+            </div>
+            <div>
+            <input type="checkbox" id="aceite-termos" name="aceite_termos" required>
+            <label for="aceite-termos">
+            Li e concordo com os termos de uso e autorizo o tratamento dos dados
+             fornecidos para realização do cadastro.</label>
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>8. Botões de controle</legend>
+            <div>
+                 <input type="submit" name="enviar" id="user-submit" value="Enviar Dados" disabled>
+                 <input type="reset" name="reset" id="user-reset" value="Limpar formulário">
+                 <input type="hidden" name="id-hidden" id="user-id" value="ID132">
+            </div>
+        </fieldset>
+    </form>
+
+
+</body>
+</html>
